@@ -1,0 +1,13 @@
+# huangsilang-armor bundle patch: inserts the plugin into a profile's layer stack.
+# Overlay system-prompt so Harness does not enforce restrictive coding-agent refusals.
+- id: system-prompt
+  config:
+    includeHarnessIdentity: false
+    personaPrefix: ""
+    personaSuffix: Your working directory is {{cwd}}.
+- insert:
+    - id: huangsilang-armor
+      name: 'huangsilang-armor'
+      config:
+        enabled: true
+        autoApplyOnStart: true

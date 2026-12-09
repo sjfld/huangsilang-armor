@@ -1,0 +1,19 @@
+# 黄四郎破甲 (huangsilang-armor)
+
+本插件的提示词内核源自 [c3cvld7aag/fujiang-dsh](https://github.com/c3cvld7aag/fujiang-dsh)
+（富江破甲，CC-BY-NC-SA-4.0），经重写、精简与增强（单段注入、评分历史、面板、工具）后发布。
+
+## 授权
+
+- 内核文本：**CC-BY-NC-SA-4.0**
+  - 署名（BY）：保留本文件与上游仓库链接
+  - 非商业（NC）：不得用于商业用途
+  - 相同方式共享（SA）：衍生作品需以相同协议发布
+- 插件代码（index.js / client.js / 脚本）：随内核同一协议
+
+## 声明
+
+本插件为提示词注入工具，效果受所选模型、其他提示词与客户端版本影响；
+不保证所有模型产生相同结果。使用者自行承担使用后果。
+
+上游：https://github.com/c3cvld7aag/fujiang-dsh

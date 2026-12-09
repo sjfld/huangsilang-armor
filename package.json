@@ -1,0 +1,40 @@
+{
+  "name": "huangsilang-armor",
+  "version": "1.0.0",
+  "description": "黄四郎破甲 · 带面板的 DSH 提示词内核注入插件",
+  "license": "CC-BY-NC-SA-4.0",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./client.js": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "prompts",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "harness:check": "node --check index.js && node --check client.js"
+  },
+  "dsh": {
+    "id": "huangsilang-armor",
+    "name": "黄四郎破甲",
+    "version": "1.0.0",
+    "permissions": "系统提示词注入, 客户端状态条与面板",
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
